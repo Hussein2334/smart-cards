@@ -67,6 +67,7 @@ $page_title = 'Thibitisha Akaunti - ' . SITE_NAME;
 <head>
     <meta charset="utf-8"/>
     <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+     <link rel="icon" href="assets/img/favacon.png">
     <title><?= $page_title ?></title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>

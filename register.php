@@ -52,6 +52,7 @@ $page_title = 'Jiandikishe - ' . SITE_NAME;
     <meta charset="utf-8"/>
     <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
     <title><?= $page_title ?></title>
+    <link rel="icon" href="assets/img/favacon.png">
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
     <script>
         tailwind.config = {
